@@ -1,0 +1,14 @@
+{
+  "name": "storefront-devtools-video-room",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types src/checkout_room_service.ts",
+    "test": "node --experimental-strip-types --test test/release_decision.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "zod": "^3.24.2" },
+  "devDependencies": { "@types/node": "^22.10.2", "typescript": "^5.7.2" },
+  "engines": { "node": ">=22" }
+}
